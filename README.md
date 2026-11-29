@@ -16,6 +16,20 @@
 * **A. Guimarães**, et al. *Small Language Models Applied in Text Summarization Task of Health-Related News to Improve Public Health Audit: An Experimental Case Study*. **Published** at *Frontiers in Artificial Intelligence*, DOI: [https://doi.org/10.3389/frai.2026.1708993](https://doi.org/10.3389/frai.2026.1708993), 2026.
 * **A. Guimarães**, M. Colaço Junior. *A Systematic Mapping on Text Summarization Methods Applied in Health Domain*. **(Preprint)**, SSRN: [6221778](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6221778), 2025.
 
+# Skills & Stack
+- **Programming & Querying:** Python, SQL, PySpark, Spark, Scala, TypeScript, JavaScript, Bend, TLA+, HTML5, CSS3.
+- **Machine Learning & Deep Learning:** Scikit-learn, PyTorch, TensorFlow, XGBoost, CatBoost, Pandas, NumPy, Polars, Deep Learning (CNN, RNN, LSTM), NLP, Time Series Analysis, Regression, Classification, Feature Engineering.
+- **Generative AI & Agent Frameworks:** Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), AI Agents, Model Context Protocol (MCP), LangChain, LangGraph, LlamaIndex, CrewAI, AutoGen, Hugging Face, Transformers, Fine-tuning, Prompt Engineering.
+- **Vector Databases:** Pinecone, Weaviate, FAISS, OpenSearch, Qdrant, Chroma (ChromaDB), pgvector, Milvus, Elasticsearch.
+- **Databases & Data Warehouses:** BigQuery, Snowflake, PostgreSQL, Supabase (PostgreSQL, Row-Level Security), SQLite, MongoDB, Redis, Redshift, SQL Server, Athena, MySQL, Oracle, DynamoDB.
+- **Cloud Platforms & AI Services:** AWS (SageMaker, Bedrock), GCP (Vertex AI), Azure (Azure ML), Databricks, OpenAI, Anthropic.
+- **Full-Stack & Web Development:** Next.js (App Router), React, Node.js, Bun, Tailwind CSS, Supabase Auth, TanStack Query, Dexie (IndexedDB), Zod, `iron-session`, bcrypt, Resend, AbacatePay API, Webhooks.
+- **MLOps, Orchestration & Software Engineering:** MLOps, Data Pipelines (ETL/ELT), Model Deployment, Software Engineering Best Practices, Formal Verification (TLA+, Bend), Model Checking, Data-Oriented Programming (DOP), Theorem-Oriented Programming (TOP), Property-Based Testing (`fast-check`), Vitest, tsup, Monorepos (pnpm workspaces), CI/CD, Docker, Kubernetes, Airflow, MLflow, FastAPI, Flask, dbt, Terraform, Kafka, Git, GitHub.
+- **Analytics, Optimization & Statistics:** Statistics, Hypothesis Testing, Experimentation (A/B Testing), Market Basket Analysis (Apriori), Run-Rate Projections, Optimization, Operations Research, SciPy, Statsmodels, Pyomo, Gurobi, CPLEX, OR-Tools, Scikit-Optimize, Optuna.
+- **BI & Data Visualization:** Tableau, Power BI, Looker, Looker Studio, Matplotlib, Plotly, Seaborn, Metabase, Grafana, Excel.
+- **Business & Soft Skills:** End-to-End Data Science Pipeline, Business & Product Alignment, Cross-functional Collaboration, Technical & Non-technical Communication, Data Storytelling, Actionable Insights.
+- **Languages:** Portuguese (Native), English (B2), Spanish (A1).
+
 # Side Projects
 This section lists some side projects created with the aim of exploring new technologies, algorithms and models, that is, to learn.
 
